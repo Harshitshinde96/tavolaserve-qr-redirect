@@ -1,1 +1,0 @@
-# tavolaserve-qr-redirect
